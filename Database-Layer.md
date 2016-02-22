@@ -1,6 +1,6 @@
-# Database Layer
-
 This layer will be responsible for data management. Everything outside of the package will have to interact with the database through the DatabaseManager class.  
+
+### Current State
 
 Right now the DatabaseManager class is using array lists of temporary classes to "stub" the database until an implementation using SQLite can be created. 
 
