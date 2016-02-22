@@ -6,6 +6,6 @@ Right now the DatabaseManager class is using array lists of temporary classes to
 
 Currently you can interact with the "database" by adding birds and experiments, as well as searching birds and experiments.  
 
-### When adding functionality
+### When Adding Functionality
 
 Any additional unit tests for the DatabaseManager class should be added to the DatabaseManagerTest class.
