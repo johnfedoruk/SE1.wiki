@@ -6,14 +6,14 @@ Right now it mostly holds classes that extend android activities but we may want
 
 ### App Functionalities
 Here is a list of the currently permissible actions for the Animal Inventory Management System:
-* Add Birds
+* [Add Birds](https://github.com/johnfedoruk/SE1/wiki/Birds#activities-pertaining-to-birds)
 * Add Experiments
 * Add Medical History Event for a bird
-* Search Birds
+* [Search Birds](https://github.com/johnfedoruk/SE1/wiki/Birds#activities-pertaining-to-birds)
 * Search Experiments
-* View Birds
+* [View Birds](https://github.com/johnfedoruk/SE1/wiki/Birds#activities-pertaining-to-birds)
 * View Experiments
-* Edit Birds
+* [Edit Birds](https://github.com/johnfedoruk/SE1/wiki/Birds#activities-pertaining-to-birds)
 * Edit Experiments
 
 ### When Adding Functionality
