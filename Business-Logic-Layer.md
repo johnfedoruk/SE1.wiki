@@ -4,6 +4,18 @@ This layer holds all the business logic for the project
 
 Right now it mostly holds classes that extend android activities but we may want to change that so it only holds logic or utilities used by multiple classes.
 
+### App Functionalities
+Here is a list of the currently permissible actions for the Animal Inventory Management System:
+* Add Birds
+* Add Experiments
+* Add Medical History Event for a bird
+* Search Birds
+* Search Experiments
+* View Birds
+* View Experiments
+* Edit Birds
+* Edit Experiments
+
 ### When Adding Functionality
 
 Keep reusability in mind and if something is going to be needed by another class it should probably be broken off into its own utility.
